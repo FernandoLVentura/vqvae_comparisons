@@ -2,7 +2,7 @@ import glob
 import numpy as np
 import re
 
-
+# Return all AUC, F1, F1 threshold, F1 confusion matrix values, F2, F2 threshold, F2 confusion matrix values for all output files matching a given pattern.
 def read_results(outputdir = 'Output_AE', pattern = '*.txt'):
     outputfiles = [f for f in glob.glob(outputdir + '/*.txt') if re.search(outputdir + '/' + pattern,f)]
     o = outputfiles 

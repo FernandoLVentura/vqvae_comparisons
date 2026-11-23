@@ -1,5 +1,7 @@
 # Prospecting MeerKAT continuum data for anomalous radio sources with unsupervised Vector-Quantised Variational Autoencoders (VQ-VAE)
 
+Code used in our paper published here: https://academic.oup.com/rasti/article/doi/10.1093/rasti/rzag061/8762601
+
 runVQVAE_unlabelled_crosstrain.py will run the VQ VAE and generate the output files. The appropriate directories for data and output must be indicated.
 The scripts in Visualisations will give an example of producing additional plots to visualise the output.
 
